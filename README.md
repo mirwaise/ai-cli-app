@@ -1,8 +1,8 @@
 # 📰 Autonomous AI News Briefing Agent
 
-An AI-powered news intelligence application that automatically gathers the latest news on any topic, analyzes headlines using Groq Llama 3, and generates concise executive briefings.
+An autonomous intelligence pipeline engineered to automate high-velocity news aggregation, deep semantic analysis, and structured executive briefing generation under sub-second latency constraints.
 
-Built using Python, NewsAPI, Groq, and Streamlit.
+Built using Python, NewsAPI, Groq (Llama 3), and Streamlit.
 
 ## 📸 Demo
 
@@ -10,19 +10,19 @@ Built using Python, NewsAPI, Groq, and Streamlit.
 
 ## 🚀 Features
 
-- Fetches live news using NewsAPI
-- Extracts and processes top headlines
-- Generates AI-powered executive briefings
-- Streamlit web interface
-- Download briefing as text file
+- **Real-Time Data Ingestion:** Automates live news aggregation across global vectors via NewsAPI integration.
+- **Contextual Analysis Loop:** Extracts, cleans, and pre-processes top headline architectures.
+- **Ultra-Fast Inference:** Generates AI-powered executive briefings leveraging Groq Llama 3 compilation.
+- **Dynamic Web UI:** Built with an interactive Streamlit frontend for seamless control flows.
+- **Data Portability:** Allows instant compilation and downloading of generated briefings as clean text files.
 
 ## 🛠️ Tech Stack
 
-- Python
-- Streamlit
-- Groq (Llama 3)
-- NewsAPI
-- Requests
+- **Language:** Python 3.x
+- **LLM Engine & Inference:** Groq Cloud API (Meta Llama 3)
+- **Data Sourcing:** NewsAPI REST Protocol
+- **Frontend/UI:** Streamlit Architecture
+- **Networking:** HTTP Requests Library
 
 ## ▶️ Run Locally
 
